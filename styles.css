@@ -1,12 +1,12 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #1e1e2f;
+ 
+  background: #0f172a; 
 
   display: flex;
   justify-content: center;
   align-items: center;
-
   height: 100vh;
 }
 
@@ -15,11 +15,8 @@ body {
   padding: 30px;
   border-radius: 10px;
   text-align: center;
-}
 
-button {
-  background: #6c63ff;
-  color: white;
-  border: none;
-  padding: 10px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  
+  border: 1px solid #e2e8f0;
 }
